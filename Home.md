@@ -1,4 +1,4 @@
 Welcome to the SDM-Group-6 wiki!
 
 
-![](https://drive.google.com/drive/folders/17JJ6hI1z80HNawKQ-CodXrFnGjs2PJBg)
+![img](https://drive.google.com/drive/folders/17JJ6hI1z80HNawKQ-CodXrFnGjs2PJBg)
